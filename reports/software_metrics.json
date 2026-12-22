@@ -1,0 +1,117 @@
+{
+  "code": {
+    "original": {
+      "files": 1,
+      "sloc": 57,
+      "lloc": 50,
+      "comment_lines": 13,
+      "comment_ratio": 0.228,
+      "functions_methods": 0,
+      "classes": 0,
+      "avg_cyclomatic_complexity": 6.0,
+      "max_cyclomatic_complexity": 6,
+      "blocks_rank_A_pct": 0.0,
+      "maintainability_index_avg": 75.4,
+      "maintainability_index_min": 75.4,
+      "lint_issues": 0,
+      "documented_pct": 0.0,
+      "lint_issues_per_100_sloc": 0.0
+    },
+    "enhanced": {
+      "files": 16,
+      "sloc": 719,
+      "lloc": 821,
+      "comment_lines": 116,
+      "comment_ratio": 0.161,
+      "functions_methods": 73,
+      "classes": 10,
+      "avg_cyclomatic_complexity": 2.48,
+      "max_cyclomatic_complexity": 6,
+      "blocks_rank_A_pct": 96.1,
+      "maintainability_index_avg": 56.1,
+      "maintainability_index_min": 39.7,
+      "lint_issues": 0,
+      "documented_pct": 100.0,
+      "lint_issues_per_100_sloc": 0.0
+    }
+  },
+  "tests": {
+    "test_files": 14,
+    "test_sloc": 567,
+    "coverage_pct": 95.5,
+    "tests": 101,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1
+  },
+  "runtime": {
+    "legacy": {
+      "load_ms": 28.6,
+      "load_peak_memory_mb": 2.2,
+      "latency_p50_ms": 0.67,
+      "latency_p95_ms": 0.82,
+      "batch_1000_ms": 10.2,
+      "reviews_per_second": 97806,
+      "golden_accuracy": 0.5,
+      "per_click_ms_original_app": 32.8
+    },
+    "enhanced": {
+      "load_ms": 330.7,
+      "load_peak_memory_mb": 32.9,
+      "latency_p50_ms": 1.99,
+      "latency_p95_ms": 2.77,
+      "batch_1000_ms": 23.1,
+      "reviews_per_second": 43200,
+      "golden_accuracy": 0.967,
+      "per_click_ms_cached": 1.99
+    }
+  },
+  "model_quality": [
+    {
+      "model": "Legacy_LR",
+      "accuracy": 0.458,
+      "macro_f1": 0.365,
+      "neutral_recall": 0.0,
+      "realworld_macro_f1": 0.435,
+      "ms_per_review": 1.09,
+      "size_mb": 0.311
+    },
+    {
+      "model": "TFIDF_LR",
+      "accuracy": 0.753,
+      "macro_f1": 0.753,
+      "neutral_recall": 0.67,
+      "realworld_macro_f1": 0.628,
+      "ms_per_review": 1.609,
+      "size_mb": 1.748
+    },
+    {
+      "model": "TFIDF_SVM",
+      "accuracy": 0.756,
+      "macro_f1": 0.755,
+      "neutral_recall": 0.655,
+      "realworld_macro_f1": 0.637,
+      "ms_per_review": 3.003,
+      "size_mb": 4.039
+    },
+    {
+      "model": "TFIDF_CNB",
+      "accuracy": 0.727,
+      "macro_f1": 0.724,
+      "neutral_recall": 0.581,
+      "realworld_macro_f1": 0.627,
+      "ms_per_review": 1.671,
+      "size_mb": 3.155
+    },
+    {
+      "model": "DistilBERT",
+      "accuracy": 0.804,
+      "macro_f1": 0.805,
+      "neutral_recall": 0.721,
+      "realworld_macro_f1": 0.705,
+      "ms_per_review": 129.426,
+      "size_mb": 268.554
+    }
+  ],
+  "deployed_model": "TFIDF_SVM"
+}

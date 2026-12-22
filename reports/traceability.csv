@@ -1,0 +1,20 @@
+Requirement,Description,Tests,Passed,Status
+FR-01,"Classify a single review as negative, neutral or positive with class probabilities.",10,10,PASS
+FR-02,"Reject invalid input (empty, longer than 5,000 characters, no meaningful words) with a clear message.",7,7,PASS
+FR-03,Flag predictions whose top confidence is below the threshold as Uncertain.,2,2,PASS
+FR-04,Explain each prediction with the words that contributed most.,15,15,PASS
+FR-05,Break a review into sentences/clauses and detect mixed sentiment.,10,10,PASS
+FR-06,"Analyse an uploaded CSV in batch, skip empty rows, validate the file, and export results.",19,19,PASS
+FR-07,Evaluate batch predictions against an optional label column (text labels or 1-5 stars).,7,7,PASS
+FR-08,Let users switch between the enhanced and the original model.,6,6,PASS
+FR-09,Show model performance results produced by the training notebook.,2,2,PASS
+FR-10,Verify SHA-256 checksums of model files before loading and refuse tampered files.,8,8,PASS
+FR-11,Log prediction metadata and summarise it on a monitoring page.,7,7,PASS
+FR-12,"Provide a command-line interface for prediction, batch analysis, verification and monitoring.",9,9,PASS
+NFR-01,Performance: single-review prediction p95 latency under 50 ms on CPU (model already loaded).,2,2,PASS
+NFR-02,"Throughput: 1,000 reviews analysed in batch in under 5 seconds.",1,1,PASS
+NFR-03,Accuracy: enhanced model is at least as accurate as recorded at training time and beats the original.,9,8,PASS (1 skipped)
+NFR-04,Consistency: training and serving apply identical text preprocessing.,15,15,PASS
+NFR-05,Privacy: review text is never written to disk by the monitoring log.,2,2,PASS
+NFR-06,"Reliability: invalid files and model problems produce handled errors, not crashes.",14,14,PASS
+NFR-07,Usability: every page loads without errors for both models.,8,8,PASS

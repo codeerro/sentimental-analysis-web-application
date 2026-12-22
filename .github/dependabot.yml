@@ -1,0 +1,13 @@
+# Weekly update checks. Version bumps arrive as pull requests and must pass CI
+# (including the model regression tests) before they can be merged.
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly

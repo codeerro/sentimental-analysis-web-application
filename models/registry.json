@@ -1,0 +1,27 @@
+{
+  "default": "enhanced",
+  "models": {
+    "enhanced": {
+      "display_name": "Enhanced model (TF-IDF + Linear SVM)",
+      "type": "pipeline",
+      "files": {
+        "pipeline": "sentiment_pipeline.joblib"
+      },
+      "sha256": {
+        "pipeline": "4c269cc3874ed032b95de123ac61df77b3fe113e6511ea1cd89035576cf62787"
+      }
+    },
+    "legacy": {
+      "display_name": "Original model",
+      "type": "legacy",
+      "files": {
+        "model": "legacy/best_sentiment_model.pkl",
+        "vectorizer": "legacy/tfidf_vectorizer.pkl"
+      },
+      "sha256": {
+        "model": "61b74443dd16fbde24e17121a31b0fdf8e06c5ddfc4a11c8407855cdc82a1fec",
+        "vectorizer": "85fa0b8bb2460085e0355769c578e308feade53e1dfe32b954ffafc353826956"
+      }
+    }
+  }
+}

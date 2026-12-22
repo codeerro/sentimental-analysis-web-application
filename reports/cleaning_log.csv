@@ -1,0 +1,5 @@
+Step,Rows
+Raw reviews,568454
+After dropping missing values,568427
+After dropping duplicate texts,393576
+After dropping very short reviews,393575

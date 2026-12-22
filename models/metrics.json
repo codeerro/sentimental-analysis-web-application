@@ -1,0 +1,171 @@
+{
+  "deployed_model": "TFIDF_SVM",
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "created": "2026-12-01 20:42",
+  "dataset": "Amazon Fine Food Reviews (McAuley and Leskovec, 2013)",
+  "versions": {
+    "python": "3.13.16",
+    "scikit-learn": "1.6.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "joblib": "1.6.0",
+    "nltk": "3.9.1"
+  },
+  "data": {
+    "cleaning_log": {
+      "Raw reviews": 568454,
+      "After dropping missing values": 568427,
+      "After dropping duplicate texts": 393576,
+      "After dropping very short reviews": 393575
+    },
+    "train_size": 36000,
+    "test_size": 9000,
+    "realworld_size": 10000,
+    "realworld_distribution": {
+      "positive": 8352,
+      "negative": 1236,
+      "neutral": 412
+    }
+  },
+  "results": [
+    {
+      "model": "Legacy_LR",
+      "accuracy": 0.45755555555555555,
+      "macro_f1": 0.36536504286828286,
+      "neutral_recall": 0.0003333333333333333,
+      "realworld_macro_f1": 0.4353173613349755,
+      "train_time_s": null,
+      "ms_per_review": 1.0896260999999186,
+      "size_mb": 0.310579,
+      "cm_test": [
+        [
+          1511,
+          0,
+          1489
+        ],
+        [
+          662,
+          1,
+          2337
+        ],
+        [
+          394,
+          0,
+          2606
+        ]
+      ]
+    },
+    {
+      "model": "TFIDF_LR",
+      "accuracy": 0.7527777777777778,
+      "macro_f1": 0.7527192936757573,
+      "neutral_recall": 0.67,
+      "realworld_macro_f1": 0.6283590914180914,
+      "train_time_s": 19.091253757476807,
+      "ms_per_review": 1.6088243199999397,
+      "size_mb": 1.748421,
+      "cm_test": [
+        [
+          2263,
+          604,
+          133
+        ],
+        [
+          618,
+          2010,
+          372
+        ],
+        [
+          118,
+          380,
+          2502
+        ]
+      ]
+    },
+    {
+      "model": "TFIDF_SVM",
+      "accuracy": 0.756,
+      "macro_f1": 0.7551455310180115,
+      "neutral_recall": 0.6546666666666666,
+      "realworld_macro_f1": 0.6367630657097286,
+      "train_time_s": 8.643333911895752,
+      "ms_per_review": 3.0027084599998943,
+      "size_mb": 4.038917,
+      "cm_test": [
+        [
+          2309,
+          559,
+          132
+        ],
+        [
+          644,
+          1964,
+          392
+        ],
+        [
+          113,
+          356,
+          2531
+        ]
+      ]
+    },
+    {
+      "model": "TFIDF_CNB",
+      "accuracy": 0.7271111111111112,
+      "macro_f1": 0.7235629418406061,
+      "neutral_recall": 0.581,
+      "realworld_macro_f1": 0.6266153500779251,
+      "train_time_s": 5.578600168228149,
+      "ms_per_review": 1.6709733600009713,
+      "size_mb": 3.154896,
+      "cm_test": [
+        [
+          2293,
+          499,
+          208
+        ],
+        [
+          749,
+          1743,
+          508
+        ],
+        [
+          170,
+          322,
+          2508
+        ]
+      ]
+    },
+    {
+      "model": "DistilBERT",
+      "accuracy": 0.8044444444444444,
+      "macro_f1": 0.8045148835374717,
+      "neutral_recall": 0.7213333333333334,
+      "realworld_macro_f1": 0.705026524759535,
+      "train_time_s": 626.515800912,
+      "ms_per_review": 129.42639432000078,
+      "size_mb": 268.553512,
+      "cm_test": [
+        [
+          2423,
+          530,
+          47
+        ],
+        [
+          562,
+          2164,
+          274
+        ],
+        [
+          53,
+          294,
+          2653
+        ]
+      ]
+    }
+  ]
+}
