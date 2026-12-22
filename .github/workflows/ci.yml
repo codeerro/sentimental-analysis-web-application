@@ -51,7 +51,7 @@ jobs:
           --cov-fail-under=80 --junitxml=reports/test-results.xml
       - name: Upload test evidence
         if: always() && matrix.python-version == '3.13'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: test-reports
           path: |
@@ -81,7 +81,7 @@ jobs:
       - name: Compare original vs enhanced (complexity, maintainability, speed, accuracy)
         run: python scripts/software_metrics.py
       - run: cat reports/software_metrics.md >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: software-metrics
           path: |
