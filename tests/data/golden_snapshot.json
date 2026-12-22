@@ -1,0 +1,275 @@
+{
+  "model_sha256": "4c269cc3874ed032b95de123ac61df77b3fe113e6511ea1cd89035576cf62787",
+  "predictions": [
+    {
+      "text": "Absolutely love this coffee, will definitely buy again.",
+      "prediction": "positive",
+      "probabilities": [
+        0.0212,
+        0.038,
+        0.9408
+      ]
+    },
+    {
+      "text": "Best green tea I have ever had. Fresh and fragrant.",
+      "prediction": "positive",
+      "probabilities": [
+        0.0158,
+        0.0378,
+        0.9464
+      ]
+    },
+    {
+      "text": "My dog goes crazy for these treats, highly recommend.",
+      "prediction": "positive",
+      "probabilities": [
+        0.0199,
+        0.052,
+        0.9281
+      ]
+    },
+    {
+      "text": "Excellent quality and fast delivery. Very happy with this purchase.",
+      "prediction": "positive",
+      "probabilities": [
+        0.0078,
+        0.0481,
+        0.9441
+      ]
+    },
+    {
+      "text": "Delicious snack, the whole family enjoys it.",
+      "prediction": "positive",
+      "probabilities": [
+        0.0228,
+        0.0265,
+        0.9508
+      ]
+    },
+    {
+      "text": "Great value for money and tastes wonderful.",
+      "prediction": "positive",
+      "probabilities": [
+        0.0098,
+        0.115,
+        0.8752
+      ]
+    },
+    {
+      "text": "These cookies are amazing, soft and full of flavour.",
+      "prediction": "positive",
+      "probabilities": [
+        0.0164,
+        0.1406,
+        0.843
+      ]
+    },
+    {
+      "text": "Perfect hot chocolate for winter evenings. Love it!",
+      "prediction": "positive",
+      "probabilities": [
+        0.0142,
+        0.0361,
+        0.9497
+      ]
+    },
+    {
+      "text": "Wonderful product, I order it every month now.",
+      "prediction": "positive",
+      "probabilities": [
+        0.0881,
+        0.0448,
+        0.8671
+      ]
+    },
+    {
+      "text": "Tasty, healthy and easy to prepare. Five stars.",
+      "prediction": "positive",
+      "probabilities": [
+        0.0018,
+        0.3116,
+        0.6867
+      ]
+    },
+    {
+      "text": "Terrible taste, never buying again. Not good.",
+      "prediction": "negative",
+      "probabilities": [
+        0.9498,
+        0.0482,
+        0.002
+      ]
+    },
+    {
+      "text": "The package arrived broken and the food was stale. Very disappointed.",
+      "prediction": "negative",
+      "probabilities": [
+        0.9354,
+        0.0642,
+        0.0004
+      ]
+    },
+    {
+      "text": "Awful flavour, I threw the whole bag away.",
+      "prediction": "negative",
+      "probabilities": [
+        0.949,
+        0.0309,
+        0.0201
+      ]
+    },
+    {
+      "text": "This made my dog sick. Do not buy.",
+      "prediction": "negative",
+      "probabilities": [
+        0.9564,
+        0.039,
+        0.0046
+      ]
+    },
+    {
+      "text": "Complete waste of money, tastes like cardboard.",
+      "prediction": "negative",
+      "probabilities": [
+        0.977,
+        0.0104,
+        0.0126
+      ]
+    },
+    {
+      "text": "Worst coffee I have ever tasted, bitter and burnt.",
+      "prediction": "negative",
+      "probabilities": [
+        0.9438,
+        0.0315,
+        0.0247
+      ]
+    },
+    {
+      "text": "The product was expired when it arrived. Disgusting.",
+      "prediction": "negative",
+      "probabilities": [
+        0.9268,
+        0.0527,
+        0.0205
+      ]
+    },
+    {
+      "text": "Horrible smell and the texture was slimy.",
+      "prediction": "negative",
+      "probabilities": [
+        0.9055,
+        0.0797,
+        0.0147
+      ]
+    },
+    {
+      "text": "I want a refund, this is not what was advertised.",
+      "prediction": "negative",
+      "probabilities": [
+        0.8416,
+        0.1503,
+        0.0082
+      ]
+    },
+    {
+      "text": "Very poor quality, the chips were all crushed and soggy.",
+      "prediction": "negative",
+      "probabilities": [
+        0.9424,
+        0.044,
+        0.0137
+      ]
+    },
+    {
+      "text": "It was okay, nothing special.",
+      "prediction": "neutral",
+      "probabilities": [
+        0.0686,
+        0.9306,
+        0.0008
+      ]
+    },
+    {
+      "text": "Not bad, but a bit too expensive for the size.",
+      "prediction": "neutral",
+      "probabilities": [
+        0.008,
+        0.9915,
+        0.0004
+      ]
+    },
+    {
+      "text": "The taste is fine but I expected more flavour.",
+      "prediction": "neutral",
+      "probabilities": [
+        0.0607,
+        0.9327,
+        0.0066
+      ]
+    },
+    {
+      "text": "Average product. It does the job but I probably would not reorder.",
+      "prediction": "neutral",
+      "probabilities": [
+        0.0197,
+        0.9785,
+        0.0018
+      ]
+    },
+    {
+      "text": "Decent tea, though a little weak for my liking.",
+      "prediction": "neutral",
+      "probabilities": [
+        0.0702,
+        0.8944,
+        0.0354
+      ]
+    },
+    {
+      "text": "It is alright. My kids liked it more than I did.",
+      "prediction": "neutral",
+      "probabilities": [
+        0.0585,
+        0.7778,
+        0.1637
+      ]
+    },
+    {
+      "text": "Good flavour but the portion is quite small for the price.",
+      "prediction": "neutral",
+      "probabilities": [
+        0.0352,
+        0.8337,
+        0.131
+      ]
+    },
+    {
+      "text": "Neither great nor terrible, just an ordinary snack.",
+      "prediction": "negative",
+      "probabilities": [
+        0.6942,
+        0.0942,
+        0.2116
+      ]
+    },
+    {
+      "text": "A bit too sweet for me, but otherwise acceptable.",
+      "prediction": "neutral",
+      "probabilities": [
+        0.0499,
+        0.9326,
+        0.0175
+      ]
+    },
+    {
+      "text": "Mediocre coffee, drinkable but not memorable.",
+      "prediction": "neutral",
+      "probabilities": [
+        0.2888,
+        0.7067,
+        0.0046
+      ]
+    }
+  ]
+}
