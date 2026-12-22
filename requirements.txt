@@ -2,7 +2,7 @@
 # models load correctly (see models/metrics.json -> versions).
 streamlit==1.68.0
 matplotlib==3.11.2
-scikit-learn==1.6.1
+scikit-learn==1.10.0
 numpy==2.4.6
 pandas==2.2.3
 joblib==1.6.0
